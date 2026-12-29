@@ -1,59 +1,55 @@
-# RentHouses
+# estudos/frontend/angular/01_rent_houses — Angular (tutorial)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.6.
+> Projeto de estudo do tutorial do Angular (app "Homes"/aluguel de casas).
 
-## Development server
+**Status:** `pausado` (tutorial concluído/parcial) · **Domínio/cliente:** pessoal / estudo (Angular) · **Herança:** submódulo de `estudos`
 
-To start a local development server, run:
+## O que é / Para que serve
 
-```bash
-ng serve
+Aplicação gerada pelo Angular CLI seguindo o tutorial oficial ("Your first Angular app / Homes"). Serve como referência de componentes, rotas e serviços básicos.
+
+## Features e status
+
+- [x] Projeto Angular CLI (`angular.json`, `src/`, TypeScript configurado)
+- [x] Scripts padrão (`ng serve`, `ng build`, `ng test`)
+
+## Stack
+
+- Angular 19 (conforme `package.json`)
+- TypeScript / RxJS / zone.js
+- Node.js + npm (ou compatível)
+
+## Como instalar e executar (Docker)
+
+Este projeto não usa Docker.
+
+```sh
+npm install
+npm start        # ou: ng serve
+# abre http://localhost:4200/
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Build: `npm run build`. Testes: `npm test` (Karma/Jasmine, padrão Angular CLI).
 
-## Code scaffolding
+> Observação: existe `node_modules/` localmente em algumas máquinas, mas ele **não deve ser versionado** (já coberto por `.gitignore` padrão do Angular; confirme antes de commitar).
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Estrutura do repo
 
-```bash
-ng generate component component-name
+```text
+01_rent_houses/
+├── src/                 # código da aplicação Angular
+├── public/
+├── angular.json
+├── package.json / package-lock.json
+├── tsconfig*.json
+└── README.md
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Pendências / próximos passos
 
-```bash
-ng generate --help
-```
+- [ ] Atualizar dependências se for reativar o estudo.
 
-## Building
+## Links
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Repositório: https://github.com/budkee/angular
+- Tutorial Angular: https://angular.dev/tutorials/first-app
